@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>for ayushi ♥ smit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mogra&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Mouse follower -->
+  <div class="mouse-follower" id="mouseFollower">♥</div>
+
+  <!-- Intro curtain -->
+  <div id="curtain">
+    <div class="curtain-inner">
+      <p class="curtain-whisper" id="typewriter"></p>
+      <button class="curtain-btn hidden" id="beginBtn">tap to enter our world ♥</button>
+    </div>
+  </div>
+
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ═══ OPENING ═══ -->
+  <section class="chapter chapter-intro">
+    <div class="intro-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="intro-names">
+      <span class="intro-name smit mogra-regular" style="--r:-8deg;--x:-12%">સ્મિત</span>
+      <span class="intro-heart">♥</span>
+      <span class="intro-name ayushi mogra-regular" style="--r:6deg;--x:10%">આયુષી</span>
+    </div>
+    <p class="intro-tagline">some love stories aren't perfect.<br>they're <em>real</em>. and ours is my favorite.</p>
+    <p class="intro-hint">↓ keep scrolling, my love ↓</p>
+  </section>
+
+  <!-- ═══ CHAPTER I: where it began ═══ -->
+  <section class="chapter chapter-beginning">
+    <div class="chapter-marker reveal">
+      <span class="chapter-num">I</span>
+      <span class="chapter-label mogra-regular" style="font-weight: 100;">પ્રેમના પાનાઓ પર લખાયેલો પહેલો અક્ષર</span>
+    </div>
+    <div class="beginning-layout">
+      <div class="beginning-visual reveal">
+        <div class="visual-frame">
+          <img src="https://images.unsplash.com/photo-1518199266791-5375a57590aa?w=700&h=900&fit=crop"
+            alt="Our beginning">
+          <div class="frame-glow"></div>
+        </div>
+      </div>
+      <div class="beginning-words reveal">
+        <p class="poem-line">before you,</p>
+        <p class="poem-line">the world was just<br>a place i walked through.</p>
+        <p class="poem-line accent">after you,</p>
+        <p class="poem-line">every street felt like<br>it was leading me home.</p>
+        <p class="poem-whisper">— એ દિવસ, જ્યારે "હું" માંથી "આપણે" બન્યા.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CHAPTER II: our timeline — flowing memories ═══ -->
+  <section class="chapter chapter-timeline">
+    <div class="chapter-marker reveal">
+      <span class="chapter-num">II</span>
+      <span class="chapter-label mogra-regular" style="font-weight: 100;">આપણા પ્રેમની વ્યાખ્યા</span>
+    </div>
+    <p class="chapter-prelude reveal">every moment with you became<br>a page i never wanted to end.</p>
+
+    <div class="memory-stream">
+      <article class="memory-moment reveal" data-side="left">
+        <div class="moment-image">
+          <img src="https://images.unsplash.com/photo-1522673608760-1b25b9b34644?w=500&h=600&fit=crop" alt="">
+        </div>
+        <div class="moment-body">
+          <time>the first hello</time>
+          <h3>when i first saw you smile</h3>
+          <p>i didn't know it then, but that smile rewired something inside me. the world got quieter. softer. and
+            somehow, more alive — all at once.</p>
+        </div>
+      </article>
+
+      <article class="memory-moment reveal" data-side="right">
+        <div class="moment-image">
+          <img src="https://images.unsplash.com/photo-1474558429636-667cef8d0d28?w=500&h=600&fit=crop" alt="">
+        </div>
+        <div class="moment-body">
+          <time>our adventures</time>
+          <h3>every place became beautiful</h3>
+          <p>it wasn't the scenery. it was you — laughing, pointing at things, being completely yourself. i realized i
+            wasn't falling for places. i was falling for the way you filled them.</p>
+        </div>
+      </article>
+
+      <article class="memory-moment reveal" data-side="left">
+        <div class="moment-image">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500&h=600&fit=crop" alt="">
+        </div>
+        <div class="moment-body">
+          <time>the quiet days</time>
+          <h3>when silence felt like a conversation</h3>
+          <p>no plans. no noise. just us — existing in the same room, the same breath. those ordinary afternoons?
+            they're the ones i replay in my head when i miss you.</p>
+        </div>
+      </article>
+
+      <article class="memory-moment reveal" data-side="right">
+        <div class="moment-image">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=500&h=600&fit=crop" alt="">
+        </div>
+        <div class="moment-body">
+          <time>still falling</time>
+          <h3>and i'm not done loving you</h3>
+          <p>people say love fades. they haven't met us. every day i find a new reason — a new laugh, a new look, a new
+            version of you that makes my heart skip the same way it did on day one.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══ CHAPTER III: shuffled memories pile ═══ -->
+  <section class="chapter chapter-polaroids" id="polaroidSection">
+    <div class="chapter-marker reveal">
+      <span class="chapter-num">III</span>
+      <span class="chapter-label mogra-regular" style="font-weight: 100;">પ્રેમના સંભારણા</span>
+    </div>
+    <p class="chapter-prelude reveal">these little moments? they're my whole world.<br>pick a card, any card. each one
+      holds a piece of my heart.</p>
+
+    <div class="memory-pile reveal" id="memoryPile">
+      <span class="romantic-element romantic-heart">❤</span>
+      <span class="romantic-element romantic-heart">💖</span>
+      <span class="romantic-element romantic-heart">💕</span>
+      <span class="romantic-element romantic-chocolate">🍫</span>
+      <span class="romantic-element romantic-chocolate">🍬</span>
+      <span class="romantic-element romantic-heart">💗</span>
+
+      <div class="memory-card" data-caption="the first time i held your hand"
+        data-note="my palm was sweating, but i never wanted to let go.">
+        <div class="memory-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1518199266791-5375a57590aa?w=300&h=350&fit=crop&crop=center"
+            alt="">
+        </div>
+        <span class="card-caption">the first touch</span>
+      </div>
+      <div class="memory-card" data-caption="your sleepy morning face"
+        data-note="you looked so peaceful, like an angel. i could've watched you forever.">
+        <div class="memory-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=300&h=350&fit=crop&crop=center"
+            alt="">
+        </div>
+        <span class="card-caption">morning glow</span>
+      </div>
+      <div class="memory-card" data-caption="our coffee date"
+        data-note="you spilled a little on your shirt and laughed so hard you cried. my favorite sound.">
+        <div class="memory-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=300&h=350&fit=crop&crop=center"
+            alt="">
+        </div>
+        <span class="card-caption">coffee & chaos</span>
+      </div>
+      <div class="memory-card" data-caption="rainy day dance"
+        data-note="we danced in the kitchen with no music, just our laughter.">
+        <div class="memory-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1415604934687-f3f8e1c8fe25?w=300&h=350&fit=crop&crop=center"
+            alt="">
+        </div>
+        <span class="card-caption">rainy day</span>
+      </div>
+      <div class="memory-card" data-caption="that sunset we watched"
+        data-note="the sky was pink, but all i could look at was you.">
+        <div class="memory-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1502784444187-359ac186c5bb?w=300&h=350&fit=crop&crop=center"
+            alt="">
+        </div>
+        <span class="card-caption">sunset & you</span>
+      </div>
+      <div class="memory-card" data-caption="just us"
+        data-note="no matter where we are, as long as i'm with you, i'm home.">
+        <div class="memory-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1529333241-f1f6a622b97b?w=300&h=350&fit=crop&crop=center" alt="">
+        </div>
+        <span class="card-caption">always home</span>
+      </div>
+      <div class="memory-card" data-caption="our first kiss"
+        data-note="the world stopped spinning. it was just you and me, and everything felt right.">
+        <div class="memory-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=300&h=350&fit=crop&crop=center"
+            alt="">
+        </div>
+        <span class="card-caption">our first kiss</span>
+      </div>
+      <div class="memory-card" data-caption="stargazing together"
+        data-note="we made up our own constellations. yours were always better than mine.">
+        <div class="memory-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=300&h=350&fit=crop&crop=center"
+            alt="">
+        </div>
+        <span class="card-caption">stargazing</span>
+      </div>
+      <div class="memory-card" data-caption="your beautiful smile"
+        data-note="i'd do anything just to see you smile like that again.">
+        <div class="memory-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=350&fit=crop&crop=center"
+            alt="">
+        </div>
+        <span class="card-caption">your smile</span>
+      </div>
+      <div class="memory-card" data-caption="our little adventures"
+        data-note="even the smallest trips feel like grand journeys with you.">
+        <div class="memory-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=300&h=350&fit=crop&crop=center"
+            alt="">
+        </div>
+        <span class="card-caption">adventures</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CHAPTER IV: what you are to me ═══ -->
+  <section class="chapter chapter-qualities">
+    <div class="chapter-marker reveal">
+      <span class="chapter-num">IV</span>
+      <span class="chapter-label mogra-regular" style="font-weight: 100;">તું એટલે...</span>
+    </div>
+    <p class="chapter-prelude reveal">if i could describe you in moments,<br>this is what they'd look like.</p>
+
+    <div class="quality-cloud">
+      <div class="quality-card reveal" style="--d:0.1s">
+        <span class="quality-icon">☀</span>
+        <p>you are the warmth<br>on my coldest days</p>
+      </div>
+      <div class="quality-card reveal" style="--d:0.2s">
+        <span class="quality-icon">🌙</span>
+        <p>you are the calm<br>at the end of everything</p>
+      </div>
+      <div class="quality-card reveal" style="--d:0.3s">
+        <span class="quality-icon">✦</span>
+        <p>you are the reason<br>i believe in beautiful things</p>
+      </div>
+      <div class="quality-card reveal" style="--d:0.4s">
+        <span class="quality-icon">♥</span>
+        <p>you are my favorite<br>part of every day</p>
+      </div>
+      <div class="quality-card reveal" style="--d:0.5s">
+        <span class="quality-icon">🌸</span>
+        <p>you are gentle strength —<br>soft and unbreakable</p>
+      </div>
+      <div class="quality-card reveal" style="--d:0.6s">
+        <span class="quality-icon">∞</span>
+        <p>you are the forever<br>i never knew i wanted</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CHAPTER V: a love letter, line by line ═══ -->
+  <section class="chapter chapter-loveletter" id="loveletterSection">
+    <div class="chapter-marker reveal">
+      <span class="chapter-num">V</span>
+      <span class="chapter-label">lines written just for you</span>
+    </div>
+    <p class="chapter-prelude reveal">hover over the phrases.<br>each one hides a little piece of my heart.</p>
+
+    <div class="loveletter-scroll reveal" id="loveletterScroll">
+      <div class="letter-line"
+        data-full="when i first saw you, i didn't know that one person could make the whole world feel brighter.">
+        <span class="line-start">when i first saw you,</span>
+        <span class="line-hint">…</span>
+        <span class="line-full">when i first saw you, i didn't know that one person could make the whole world feel
+          brighter.</span>
+      </div>
+      <div class="letter-line"
+        data-full="you're the first person i want to tell when something good happens, and the first person i want to hold when it doesn't.">
+        <span class="line-start">you're my first thought</span>
+        <span class="line-hint">…</span>
+        <span class="line-full">you're the first person i want to tell when something good happens, and the first person
+          i want to hold when it doesn't.</span>
+      </div>
+      <div class="letter-line"
+        data-full="even the boring, ordinary days feel like adventures as long as i'm spending them with you.">
+        <span class="line-start">ordinary days</span>
+        <span class="line-hint">…</span>
+        <span class="line-full">even the boring, ordinary days feel like adventures as long as i'm spending them with
+          you.</span>
+      </div>
+      <div class="letter-line"
+        data-full="i love the way your eyes light up when you talk about the things you're passionate about. it's my favorite view.">
+        <span class="line-start">your eyes</span>
+        <span class="line-hint">…</span>
+        <span class="line-full">i love the way your eyes light up when you talk about the things you're passionate
+          about. it's my favorite view.</span>
+      </div>
+      <div class="letter-line"
+        data-full="no matter how hard my day is, hearing your voice makes everything feel okay again.">
+        <span class="line-start">your voice</span>
+        <span class="line-hint">…</span>
+        <span class="line-full">no matter how hard my day is, hearing your voice makes everything feel okay
+          again.</span>
+      </div>
+      <div class="letter-line"
+        data-full="i'm not perfect, and neither are we, but every imperfection feels perfect because it's ours.">
+        <span class="line-start">our imperfections</span>
+        <span class="line-hint">…</span>
+        <span class="line-full">i'm not perfect, and neither are we, but every imperfection feels perfect because it's
+          ours.</span>
+      </div>
+      <div class="letter-line"
+        data-full="i promise to love you a little more every single day, for the rest of my life.">
+        <span class="line-start">i promise</span>
+        <span class="line-hint">…</span>
+        <span class="line-full">i promise to love you a little more every single day, for the rest of my life.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CHAPTER VI: constellation — emotional, not a puzzle ═══ -->
+  <section class="chapter chapter-constellation">
+    <div class="constellation-sky">
+      <p class="constellation-poem reveal">
+        on the night i realized i loved you,<br>
+        i looked up and saw our names<br>
+        written in the stars.
+      </p>
+      <div class="sky-names reveal">
+        <span class="sky-name">Smit</span>
+        <span class="sky-heart">✦</span>
+        <span class="sky-name">Ayushi</span>
+      </div>
+      <div class="floating-stars" aria-hidden="true">
+        <span style="--x:10%;--y:20%;--d:0s">✦</span>
+        <span style="--x:25%;--y:60%;--d:1s">✧</span>
+        <span style="--x:45%;--y:15%;--d:2s">✦</span>
+        <span style="--x:70%;--y:45%;--d:0.5s">✧</span>
+        <span style="--x:85%;--y:25%;--d:1.5s">✦</span>
+        <span style="--x:55%;--y:70%;--d:2.5s">✧</span>
+        <span style="--x:15%;--y:80%;--d:3s">✦</span>
+        <span style="--x:90%;--y:75%;--d:0.8s">✧</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CHAPTER VII: the letter ═══ -->
+  <section class="chapter chapter-letter">
+    <div class="chapter-marker reveal">
+      <span class="chapter-num">VII</span>
+      <span class="chapter-label">a letter for you</span>
+    </div>
+
+    <div class="letter-scene reveal">
+      <div class="sealed-letter" id="sealedLetter">
+        <div class="letter-paper-fold">
+          <div class="letter-wax" id="letterWax">
+            <span class="wax-seal">S♥A</span>
+            <p class="wax-hint">gently open when you're ready</p>
+          </div>
+          <div class="letter-contents hidden" id="letterContents">
+            <p class="letter-date">written with all my heart</p>
+            <h2 class="letter-to">my dearest Ayushi,</h2>
+            <div class="letter-body">
+              <p>i made this little world for you — not because love needs a website, but because what i feel for you is
+                too vast to fit inside a diary alone. some love needs room to breathe, to glow, to unfold slowly the way
+                you unfold it in me.</p>
+              <p>you are warmth when the world feels cold. you are laughter when everything feels heavy. you are the
+                first person i want to tell things to — the victories, the silly thoughts, the quiet fears, the random
+                moments that only matter because <em>you</em> would understand.</p>
+              <p>our photos, our memories, the diary i put together — they're all pieces of a story i never want to stop
+                writing. with you, even the ordinary days feel like chapters worth keeping. especially those.</p>
+              <p>thank you for your kindness. your patience. your smile. thank you for choosing me, again and again, in
+                all the small ways that actually matter.</p>
+              <p class="letter-closing">i love you — not as a promise i make once,<br>but as a truth i live every day.
+              </p>
+            </div>
+            <p class="letter-sign">always, always yours<br><strong>Smit</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FINALE: celebration ═══ -->
+  <section class="chapter chapter-finale">
+    <div class="finale-glow"></div>
+    <div class="finale-inner reveal">
+      <p class="finale-pre">this is not the end of our story.</p>
+      <h2 class="finale-name">Ayushi,</h2>
+      <p class="finale-poem">
+        you are my favorite hello<br>
+        and my hardest goodbye.<br><br>
+        you are every good thing<br>
+        i didn't know i was looking for.<br><br>
+        and loving you —<br>
+        imperfect, messy, real loving you —<br>
+        is the most beautiful thing<br>
+        i have ever done.
+      </p>
+      <div class="finale-us">
+        <span>Smit</span>
+        <span class="finale-heart">♥</span>
+        <span>Ayushi</span>
+      </div>
+      <button class="finale-btn" id="hugBtn">feel this hug ♥</button>
+      <p class="finale-hug hidden" id="hugMsg">
+        *pulls you close, holds you tight*<br><br>
+        i love you, Ayushi.<br>
+        today, tomorrow, always.<br>
+        — Smit ♥
+      </p>
+      <p class="finale-note">scan this anytime you need to remember — you are so deeply loved.</p>
+    </div>
+  </section>
+
+  <!-- Memory viewer -->
+  <div class="memory-viewer hidden" id="memoryViewer">
+    <div class="viewer-backdrop"></div>
+    <div class="viewer-content">
+      <button class="viewer-close" aria-label="Close">&times;</button>
+
+      <div class="viewer-text viewer-text-top" id="viewerTextTop"></div>
+
+      <div class="viewer-image-container">
+        <img id="viewerImg" src="" alt="">
+      </div>
+
+      <div class="viewer-text viewer-text-left" id="viewerTextLeft"></div>
+      <div class="viewer-text viewer-text-right" id="viewerTextRight"></div>
+
+      <div class="viewer-text viewer-text-bottom" id="viewerTextBottom"></div>
+    </div>
+  </div>
+
+  <!-- Soft moment overlay for whispers -->
+  <div class="moment-overlay hidden" id="momentOverlay">
+    <p id="momentText"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
