@@ -1,4 +1,4 @@
-/* SMIT ♥ AYUSHI — emotional journey (no gamification) */
+/* SMIT ♥ Aayushi — emotional journey (no gamification) */
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => document.querySelectorAll(s);
@@ -89,7 +89,7 @@ function gentleBurst(x, y, count = 12) {
 
 /* ── Intro typewriter ── */
 const introLines = [
-  'hey, Ayushi...',
+  'hey, Aayushi...',
   'i made something for you.',
   'not perfect. just... us.',
   'ready?'

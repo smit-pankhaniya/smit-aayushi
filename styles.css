@@ -292,7 +292,7 @@ em {
   color: var(--deep);
 }
 
-.intro-name.ayushi {
+.intro-name.Aayushi {
   color: var(--gold);
   animation-delay: -3.5s;
 }
@@ -441,7 +441,7 @@ em {
 }
 
 .poem-whisper {
-  font-family: 'Caveat', cursive;
+  font-family: "Mogra", system-ui;
   font-size: 1.35rem;
   color: var(--gold);
   margin-top: 1.5rem;
