@@ -736,7 +736,7 @@ em {
 }
 
 .line-hint {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'mogra', system-ui;
   font-style: italic;
   color: var(--ink-soft);
   opacity: 0.6;
