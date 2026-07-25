@@ -35,7 +35,7 @@ body {
 
 .mogra-regular {
   font-family: "Mogra", system-ui;
-  font-weight: 400;
+  font-weight: 300;
   font-style: normal;
 }
 
@@ -729,10 +729,10 @@ em {
 }
 
 .line-start {
-  font-family: 'Playfair Display', serif;
+  font-family: 'mogra', system-ui;
   font-size: clamp(1.4rem, 3vw, 1.8rem);
   color: var(--deep);
-  font-weight: 500;
+  font-weight: 100;
 }
 
 .line-hint {
@@ -749,7 +749,7 @@ em {
 }
 
 .line-full {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'mogra', system-ui;
   font-size: clamp(1.1rem, 2.5vw, 1.3rem);
   color: var(--ink);
   line-height: 1.7;
