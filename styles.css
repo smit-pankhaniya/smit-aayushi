@@ -1213,13 +1213,14 @@ em {
   position: relative;
   width: 100%;
   height: 100%;
-  max-width: 900px;
-  max-height: 90vh;
+  max-width: 100%;
+  max-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
   transform: scale(1) rotate(0deg);
   opacity: 1;
+  padding: 1rem;
   transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.6s ease;
 }
 
@@ -1253,11 +1254,13 @@ em {
   padding: 16px;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), 0 0 40px rgba(222, 138, 138, 0.25);
   transform: rotate(-1deg);
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
 }
 
 .viewer-image-container img {
   width: 100%;
-  max-width: 400px;
   aspect-ratio: 3/4;
   object-fit: cover;
   display: block;
@@ -1271,59 +1274,118 @@ em {
   font-size: clamp(1.4rem, 3vw, 2.2rem);
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
   opacity: 0;
-  transition: opacity 0.6s ease 0.3s, transform 0.6s ease 0.3s;
-}
-
-.memory-viewer:not(.hidden) .viewer-text {
-  opacity: 1;
+  z-index: 3;
+  transform-origin: center;
+  transition: opacity 0.8s ease;
+  animation-delay: var(--anim-delay, 0s);
+  animation-duration: var(--anim-duration, 6s);
 }
 
 .viewer-text-top {
-  top: 8%;
+  transition-delay: 0.4s;
+  top: 2%;
   left: 50%;
-  transform: translateX(-50%) translateY(-20px);
+  transform: translateX(-50%) translateY(-40px) rotate(-10deg) scale(0.7);
   text-align: center;
-}
-
-.memory-viewer:not(.hidden) .viewer-text-top {
-  transform: translateX(-50%) translateY(0);
+  letter-spacing: 0.02em;
 }
 
 .viewer-text-bottom {
-  bottom: 8%;
+  transition-delay: 0.7s;
+  bottom: 2%;
   left: 50%;
-  transform: translateX(-50%) translateY(20px);
+  transform: translateX(-50%) translateY(40px) rotate(8deg) scale(0.7);
   text-align: center;
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
 }
 
-.memory-viewer:not(.hidden) .viewer-text-bottom {
-  transform: translateX(-50%) translateY(0);
-}
-
 .viewer-text-left {
-  left: 5%;
-  top: 50%;
-  transform: translateY(-50%) translateX(-20px) rotate(-8deg);
-  max-width: 180px;
+  transition-delay: 0.5s;
+  left: 5vw;
+  top: 40%;
+  z-index: 5;
+  transform: translateY(-50%) translateX(-50px) rotate(-25deg) scale(0.6);
+  max-width: 160px;
   text-align: right;
 }
 
-.memory-viewer:not(.hidden) .viewer-text-left {
-  transform: translateY(-50%) translateX(0) rotate(-8deg);
+.viewer-text-right {
+  transition-delay: 0.6s;
+  right: 5vw;
+  top: 60%;
+  transform: translateY(-50%) translateX(50px) rotate(25deg) scale(0.6);
+  max-width: 160px;
+  text-align: left;
+  z-index: 5;
 }
 
-.viewer-text-right {
-  right: 5%;
-  top: 50%;
-  transform: translateY(-50%) translateX(20px) rotate(8deg);
-  max-width: 180px;
-  text-align: left;
+.memory-viewer:not(.hidden) .viewer-text {
+  opacity: 1;
+  animation-name: floatViewerText;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-play-state: running;
+  animation-fill-mode: both;
+}
+
+.memory-viewer:not(.hidden) .viewer-text-top {
+  transform: none;
+  animation-duration: 6.5s;
+  animation-delay: 1.2s;
+  --float-x: 0px;
+  --float-y: 8px;
+  --base-transform: translateX(-50%) translateY(0) rotate(-1.5deg) scale(1);
+}
+
+.memory-viewer:not(.hidden) .viewer-text-bottom {
+  transform: none;
+  animation-duration: 7s;
+  animation-delay: 1.5s;
+  --float-x: 0px;
+  --float-y: 10px;
+  --base-transform: translateX(-50%) translateY(0) rotate(1deg) scale(1);
+}
+
+.memory-viewer:not(.hidden) .viewer-text-left {
+  transform: none;
+  animation-duration: 5.5s;
+  animation-delay: 1.3s;
+  --float-x: 6px;
+  --float-y: 12px;
+  --base-transform: translateY(-50%) translateX(0) rotate(-11deg) scale(1);
 }
 
 .memory-viewer:not(.hidden) .viewer-text-right {
-  transform: translateY(-50%) translateX(0) rotate(8deg);
+  transform: none;
+  animation-duration: 6s;
+  animation-delay: 1.4s;
+  --float-x: 6px;
+  --float-y: 10px;
+  --base-transform: translateY(-50%) translateX(0) rotate(9deg) scale(1);
+}
+
+@keyframes floatViewerText {
+  0%, 100% {
+    transform: 
+      var(--base-transform, translateY(0) translateX(0) rotate(0deg) scale(1)) 
+      translate(0px, 0px);
+  }
+  25% {
+    transform: 
+      var(--base-transform, translateY(0) translateX(0) rotate(0deg) scale(1)) 
+      translate(calc(var(--float-x, 5px) * 0.5), calc(-1 * var(--float-y, 10px) * 0.5));
+  }
+  50% {
+    transform: 
+      var(--base-transform, translateY(0) translateX(0) rotate(0deg) scale(1)) 
+      translate(0px, calc(-1 * var(--float-y, 10px)));
+  }
+  75% {
+    transform: 
+      var(--base-transform, translateY(0) translateX(0) rotate(0deg) scale(1)) 
+      translate(calc(-1 * var(--float-x, 5px) * 0.5), calc(-1 * var(--float-y, 10px) * 0.5));
+  }
 }
 
 /* ── Responsive (Mobile-First) ── */
@@ -1401,18 +1463,74 @@ em {
   }
 
   /* Memory Viewer */
+  .viewer-image-container {
+    max-width: 200px;
+    padding: 12px;
+  }
+  
   .viewer-image-container img {
-    max-width: 260px;
+    max-width: 100%;
   }
 
   .viewer-text {
-    font-size: clamp(1.1rem, 4vw, 1.6rem);
+    font-size: clamp(1rem, 3.5vw, 1.4rem);
   }
 
-  .viewer-text-left,
+  .viewer-text-top {
+    top: 5%;
+    transform: translateX(-50%) translateY(-30px) rotate(-8deg) scale(0.7);
+  }
+  
+  .memory-viewer:not(.hidden) .viewer-text-top {
+    transform: none;
+    --base-transform: translateX(-50%) translateY(0) rotate(-1.5deg) scale(1);
+    --float-x: 0px;
+    --float-y: 7px;
+  }
+
+  .viewer-text-bottom {
+    bottom: 5%;
+    max-width: 240px;
+    transform: translateX(-50%) translateY(30px) rotate(6deg) scale(0.7);
+  }
+  
+  .memory-viewer:not(.hidden) .viewer-text-bottom {
+    transform: none;
+    --base-transform: translateX(-50%) translateY(0) rotate(1deg) scale(1);
+    --float-x: 0px;
+    --float-y: 8px;
+  }
+
+  .viewer-text-left {
+    left: 3vw;
+    top: 38%;
+    max-width: 90px;
+    font-size: 0.95rem;
+    text-align: right;
+    transform: translateY(-50%) translateX(-40px) rotate(-20deg) scale(0.6);
+  }
+  
+  .memory-viewer:not(.hidden) .viewer-text-left {
+    transform: none;
+    --base-transform: translateY(-50%) translateX(0) rotate(-10deg) scale(1);
+    --float-x: 5px;
+    --float-y: 10px;
+  }
+
   .viewer-text-right {
-    max-width: 120px;
-    font-size: 1rem;
+    right: 3vw;
+    top: 62%;
+    max-width: 90px;
+    font-size: 0.95rem;
+    text-align: left;
+    transform: translateY(-50%) translateX(40px) rotate(20deg) scale(0.6);
+  }
+  
+  .memory-viewer:not(.hidden) .viewer-text-right {
+    transform: none;
+    --base-transform: translateY(-50%) translateX(0) rotate(8deg) scale(1);
+    --float-x: 5px;
+    --float-y: 9px;
   }
 }
 
@@ -1445,21 +1563,74 @@ em {
   }
 
   /* Memory Viewer */
-  .viewer-image-container img {
+  .viewer-image-container {
     max-width: 220px;
+    padding: 10px;
+  }
+  
+  .viewer-image-container img {
+    max-width: 100%;
   }
 
   .viewer-text-top {
-    top: 10%;
+    top: 6%;
+    left: 50%;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    transform: translateX(-50%) translateY(-25px) rotate(-8deg) scale(0.7);
+  }
+  
+  .memory-viewer:not(.hidden) .viewer-text-top {
+    transform: none;
+    --base-transform: translateX(-50%) translateY(0) rotate(-2deg) scale(1);
+    --float-x: 0px;
+    --float-y: 6px;
   }
 
   .viewer-text-bottom {
-    bottom: 10%;
+    bottom: 6%;
+    left: 50%;
+    font-size: 0.85rem;
+    max-width: 220px;
+    transform: translateX(-50%) translateY(25px) rotate(6deg) scale(0.7);
+  }
+  
+  .memory-viewer:not(.hidden) .viewer-text-bottom {
+    transform: none;
+    --base-transform: translateX(-50%) translateY(0) rotate(1deg) scale(1);
+    --float-x: 0px;
+    --float-y: 8px;
   }
 
-  .viewer-text-left,
+  .viewer-text-left {
+    left: 1.5vw;
+    top: 36%;
+    max-width: 80px;
+    font-size: 0.8rem;
+    text-align: right;
+    transform: translateY(-50%) translateX(-30px) rotate(-18deg) scale(0.6);
+  }
+  
+  .memory-viewer:not(.hidden) .viewer-text-left {
+    transform: none;
+    --base-transform: translateY(-50%) translateX(0) rotate(-12deg) scale(1);
+    --float-x: 4px;
+    --float-y: 9px;
+  }
+
   .viewer-text-right {
-    display: none;
-    /* Hide side text on very small screens */
+    right: 1.5vw;
+    top: 64%;
+    max-width: 80px;
+    font-size: 0.8rem;
+    text-align: left;
+    transform: translateY(-50%) translateX(30px) rotate(18deg) scale(0.6);
+  }
+  
+  .memory-viewer:not(.hidden) .viewer-text-right {
+    transform: none;
+    --base-transform: translateY(-50%) translateX(0) rotate(10deg) scale(1);
+    --float-x: 4px;
+    --float-y: 8px;
   }
 }
